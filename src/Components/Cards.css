@@ -1,0 +1,70 @@
+.cards-container{
+    border: 1px solid black;
+    padding: 10px;
+    min-height: 100px;
+    min-width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+.card{
+    width: 200px;
+    height: 300px;
+    border: 1px solid pink;
+    border-radius: 8px;
+    /* overflow: hidden; */
+    box-shadow:  0 2px 5px rgba(0, 0, 0);
+    transition: transform 0.3s ease;
+    background-color: #dbe1e7;
+}
+
+.card img{
+    display: block;
+    width: 100%;
+    height: 220px;
+    margin: 0 auto;
+
+}
+
+.card h2, .card p{
+    margin: 6px 10px;
+    text-align: center;
+    color: #333;
+}
+.card-container{
+    border: 1px solid black;
+    padding: 10px;
+    min-height: 100px;
+    min-width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.cards{
+    width: 200px;
+    height: 300px;
+    border: 1px solid pink;
+    border-radius: 8px;
+    /* overflow: hidden; */
+    box-shadow:  0 2px 5px rgba(0, 0, 0);
+    transition: transform 0.3s ease;
+    background-color: #dbe1e7;
+}
+
+.cards img{
+    display: block;
+    width: 100%;
+    height: 220px;
+    margin: 0 auto;
+
+}
+
+.cards h2, .cards p{
+    margin: 6px 10px;
+    text-align: center;
+    color: #333;
+}
